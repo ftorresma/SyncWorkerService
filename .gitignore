@@ -1,0 +1,217 @@
+# ============================================================
+# .gitignore — .NET Microservices + Worker Services
+# ============================================================
+
+# ---------------------------------------------------------------
+# BUILD OUTPUT
+# ---------------------------------------------------------------
+[Dd]ebug/
+[Rr]elease/
+[Bb]in/
+[Oo]bj/
+[Oo]ut/
+x64/
+x86/
+[Ww][Ii][Nn]32/
+[Aa][Rr][Mm]/
+[Aa][Rr][Mm]64/
+
+# ---------------------------------------------------------------
+# .NET / MSBuild
+# ---------------------------------------------------------------
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+*.userprefs
+*.DotSettings.user
+project.lock.json
+project.fragment.lock.json
+artifacts/
+_UpgradeReport_Files/
+Backup*/
+UpgradeLog*.XML
+UpgradeLog*.htm
+ServiceFabricBackup/
+*.rptproj.bak
+
+# ---------------------------------------------------------------
+# VISUAL STUDIO
+# ---------------------------------------------------------------
+.vs/
+.vscode/
+*.VC.db
+*.VC.VC.opendb
+*.sdf
+*.opensdf
+*.cachefile
+*.aps
+*.ncb
+*.opendb
+*.tlb
+*.tlh
+*.bak
+*.cache
+*.ilk
+*.log
+[Tt]est[Rr]esult*/
+[Bb]uild[Ll]og.*
+*.pidb
+*.pdb
+*.pgc
+*.pgd
+*.rsp
+*.sbr
+*.ipch
+*.psess
+*.vsp
+*.vspx
+*.sap
+*.e2e
+*_i.c
+*_p.c
+*_h.h
+*.meta
+
+# ---------------------------------------------------------------
+# NUGET
+# ---------------------------------------------------------------
+*.nupkg
+*.snupkg
+**/[Pp]ackages/
+!**/[Pp]ackages/build/
+*.nuget.props
+*.nuget.targets
+nuget.config
+!nuget.config.example
+packages/
+.nuget/
+
+# ---------------------------------------------------------------
+# RIDER / JETBRAINS
+# ---------------------------------------------------------------
+.idea/
+*.sln.iml
+_ReSharper*/
+*.[Rr]e[Ss]harper
+*.DotSettings
+
+# ---------------------------------------------------------------
+# DOCKER
+# ---------------------------------------------------------------
+# Ignorar overrides locales, conservar los base
+docker-compose.override.yml
+docker-compose.local.yml
+.dockerignore.local
+
+# ---------------------------------------------------------------
+# SECRETS & CONFIGURATION SENSIBLE
+# ---------------------------------------------------------------
+appsettings.local.json
+appsettings.*.local.json
+appsettings.Development.json
+appsettings.Staging.json
+appsettings.Production.json
+secrets.json
+*.pfx
+*.p12
+*.key
+*.pem
+*.cer
+*.crt
+.env
+.env.*
+!.env.example
+
+# ---------------------------------------------------------------
+# WORKER SERVICE / HOSTED SERVICES
+# ---------------------------------------------------------------
+# Archivos de estado / checkpoint de workers
+*.checkpoint
+*.offset
+worker-state/
+checkpoints/
+
+# ---------------------------------------------------------------
+# LOGS
+# ---------------------------------------------------------------
+*.log
+*.log.*
+logs/
+log/
+[Ll]og[Ss]/
+
+# ---------------------------------------------------------------
+# TEST / COVERAGE
+# ---------------------------------------------------------------
+[Tt]est[Rr]esult*/
+TestResults/
+coverage/
+coverage.xml
+coverage.json
+*.coverage
+*.coveragexml
+*.trx
+BenchmarkDotNet.Artifacts/
+
+# ---------------------------------------------------------------
+# PUBLISH / DEPLOY OUTPUT
+# ---------------------------------------------------------------
+publish/
+PublishOutput/
+**/publish/
+drop/
+
+# ---------------------------------------------------------------
+# ENTITY FRAMEWORK / MIGRATIONS TEMP
+# ---------------------------------------------------------------
+# NO ignorar la carpeta Migrations — debe ir al repo
+# Sí ignorar snapshots temporales o scripts generados
+*.efbundle
+efbundle
+
+# ---------------------------------------------------------------
+# NODE / FRONTEND (si hay blazor o razor pages con npm)
+# ---------------------------------------------------------------
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+dist/
+.parcel-cache/
+.next/
+
+# ---------------------------------------------------------------
+# OS
+# ---------------------------------------------------------------
+.DS_Store
+Thumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+*.lnk
+
+# ---------------------------------------------------------------
+# TERRAFORM / INFRA (si hay IaC en el repo)
+# ---------------------------------------------------------------
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfvars
+!*.tfvars.example
+crash.log
+override.tf
+override.tf.json
+
+# ---------------------------------------------------------------
+# KUBERNETES / HELM (valores locales)
+# ---------------------------------------------------------------
+**/values.local.yaml
+**/values.dev.yaml
+kubeconfig
+.kube/
+
+# ---------------------------------------------------------------
+# CI/CD ARTIFACTS
+# ---------------------------------------------------------------
+.github/artifacts/
+pipeline-output/
